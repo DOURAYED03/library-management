@@ -60,6 +60,8 @@ Do not expose database errors or stack traces to end users. Validate and sanitiz
 
 Run the application through Apache/PHP rather than opening PHP files directly in a browser. Test book and user workflows against a disposable development database.
 
+GitHub Actions runs PHP syntax checks on every pull request and push to `main`. The workflow validates PHP parsing; it does not replace integration tests against MySQL.
+
 ## Roadmap
 
 - [ ] Add a safe example configuration and setup instructions
